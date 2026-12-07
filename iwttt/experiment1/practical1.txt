@@ -1,0 +1,98 @@
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+ Answer:
+Client–Server Architecture
+Client–Server Architecture
+Client–server architecture is a model in which two main components communicate over a network:
+•	Client: The device or application that requests a service. A web browser such as Chrome, Firefox, or Edge acts as a client.
+•	Server: A computer or application that receives requests, processes them, and sends back responses. For example, a web server can provide HTML, CSS, JavaScript, images, or data.
+•	Network: Connects the client and server, commonly using the Internet and protocols such as HTTP/HTTPS.
+
+Components of Client-Server Architecture
+The following components work together to enable communication, processing, and service delivery in a client-server system.
+•	Client: A device or application that sends requests to the server and displays the received results to users.
+•	Server: A central system that processes client requests, manages resources, and returns appropriate responses.
+•	Network: Provides the communication channel between clients and servers, enabling reliable data transfer.
+•	Middleware: Acts as a bridge between components by handling services such as authentication, messaging, and logging.
+•	Database: Stores, organizes, and manages application data while ensuring security and consistency.
+•	User Interface (UI): The front-end component through which users interact with the application and view results.
+Application Logic: Contains the business rules and processing logic that handle requests and coordinate data flow between components.
+Importance in System Design
+Client-server architecture is critically important in system design for several reasons:
+•	Centralized Management: Simplifies maintenance, monitoring, and security by managing resources from a single server.
+•	Scalability: Supports growth by adding or upgrading servers without major changes to the system.
+•	Resource Optimization: Efficiently distributes workload between clients (interaction) and servers (processing & storage).
+•	Reliability and Availability: Ensures continuous service using redundancy, backups, and load balancing.
+•	Enhanced Security: Improves data protection through centralized control, encryption, and authentication.
+How Client-Server Architecture Works
+How does your browser know what to show when you type in a URL?
+Or how does your Spotify app pull in your favorite playlist in seconds?
+It all comes down to how clients and servers talk to each other.
+Let’s walk through it step by step.
+The Client Initiates a Request: You (the client) perform an action like clicking a link, pressing “Send” on an email, or opening an app. That action triggers a request to a server.
+The Request Travels Over the Network: This request usually in the form of an HTTP message is sent over the internet to a server’s IP address. Think of it like mailing a letter to a specific address.
+The Server Receives and Processes the Request: The server listens on a specific port and handles incoming requests. It processes the data, runs logic, queries a database if needed, and prepares a response.
+The Server Sends Back a Response: Once processing is done, the server sends the result back. This could be:
+A webpage
+Search results
+A confirmation message
+JSON data for a mobile app
+The Client Displays the Response: The client receives the response and renders it on screen. What you see in your browser or app is the result of this back-and-forth.
+A simplified flow is:
+┌─────────────┐       HTTP Request                         ┌─────────────┐
+│                             │ ────────────────────────> │                            │
+│   Browser           │                                                          │     Server           │
+│   (Client)             │ <──────────────────────── │                            │
+│                             │       HTTP Response                       │                            │
+└─────────────┘                                                         └─────────────┘
+
+Key Technologies Involved
+Here are some of the technologies that enable this communication:
+HTTP/HTTPS: The most common protocol used by browsers and web servers for communication.
+DNS (Domain Name System): Translates human-friendly domain names (like algomaster.io) into server IP addresses.
+TCP/IP: The underlying protocol that ensures data packets are delivered reliably between client and server.
+Ports: Servers listen on specific ports (like 80 for HTTP or 443 for HTTPS) to accept requests.
+
+
+
+Advantages of Client–Server Architecture
+1.	Centralized management: Data and application logic can be managed on servers.
+2.	Resource sharing: Multiple clients can access the same services.
+3.	Scalability: Servers and supporting infrastructure can be expanded as demand grows.
+4.	Maintenance: Application updates can often be deployed centrally.
+5.	Security controls: Authentication, authorization, and access policies can be implemented on the server.
+6.	Data consistency: Centralized data management can help maintain consistent records.
+17. Limitations of Client–Server Architecture
+1.	Server dependency: If a required server becomes unavailable, clients may lose access to its service.
+2.	Network dependency: Slow or interrupted network connections can affect performance.
+3.	Server cost: Hosting, maintenance, and infrastructure require resources.
+4.	Security risks: Poorly secured servers can expose data or services.
+5.	Performance bottlenecks: A server may become overloaded when too many requests arrive.
+6.	Maintenance requirements: Servers need monitoring, updates, backups, and security management.
+Browser Developer Tools
+Browser Developer Tools are built-in utilities that help developers inspect, debug, and analyze websites.
+The Network panel is especially useful for observing communication between the browser and the server.
+Important panels include:
+•	Elements: Examines the HTML document structure and the rendered DOM.
+•	Console: Displays JavaScript errors, warnings, and messages.
+•	Network: Records requests and responses for documents, scripts, stylesheets, images, and APIs.
+•	Sources: Helps inspect and debug JavaScript and other loaded resources.
+•	Application: Inspects storage, cookies, service workers, and related resources.
+
+HTTP Request Headers
+Request headers provide additional information to the server.
+Common examples include:
+•	Accept: Indicates the response formats the client can accept.
+•	User-Agent: Identifies information about the browser and client environment.
+•	Content-Type: Specifies the media type of the request body.
+•	Cookie: Sends applicable cookies to the server.
+•	Authorization: Carries authentication credentials or tokens when required.
+Applications of Client–Server Architecture
+Client–Server Architecture is used in many real-world systems, including:
+•	University and college websites.
+•	Online student registration systems.
+•	Banking and payment applications.
+•	E-commerce websites.
+•	Email services.
+•	Social media platforms.
+•	Online examination portals.
+•	Cloud-based applications.
